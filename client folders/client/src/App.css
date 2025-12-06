@@ -1,0 +1,150 @@
+.sb-home {
+  background: #f6f8fb;
+}
+
+.sb-hero {
+  padding: 4rem 0 2rem;
+  background: linear-gradient(135deg, #fff6e5, #fff);
+}
+
+.sb-hero-title {
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: #261c15;
+}
+
+.sb-hero-subtitle {
+  font-size: 1.1rem;
+  color: #4f565d;
+  max-width: 640px;
+}
+
+.sb-hero-pill-group .list-group-item {
+  border: none;
+  background: #fff;
+  margin-right: 0.5rem;
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  font-weight: 600;
+  color: #c77d0a;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.sb-stats-card {
+  border: none;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.sb-section {
+  padding: 4rem 0;
+}
+
+.sb-section-alt {
+  background: #ffffff;
+}
+
+.sb-section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.sb-section-lead {
+  font-size: 1rem;
+  color: #56606a;
+  max-width: 720px;
+}
+
+.sb-feature-card,
+.sb-journey-card,
+.sb-architecture-card {
+  border: none;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+}
+
+.sb-feature-card .card-title {
+  font-weight: 600;
+}
+
+.sb-journey-card .badge {
+  font-size: 0.8rem;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+}
+
+.sb-architecture-card .list-group-item {
+  border: none;
+  padding-left: 0;
+  padding-right: 0;
+  font-weight: 500;
+  color: #374151;
+}
+
+.sb-chat-project-card {
+  border: none;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  border-radius: 20px;
+}
+
+.sb-skill-badge {
+  background: #fff2d6;
+  color: #b25c02;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+}
+
+.sb-chat-window {
+  border: none;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+  min-height: 540px;
+}
+
+.sb-chat-messages {
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.sb-chat-bubble {
+  max-width: 80%;
+  padding: 0.75rem 1rem;
+  border-radius: 16px;
+  margin-bottom: 0.6rem;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sb-chat-bubble.mine {
+  align-self: flex-end;
+  background: #f7e4ff;
+  color: #4a1d6b;
+  margin-left: auto;
+}
+
+.sb-chat-bubble.theirs {
+  align-self: flex-start;
+  background: #e6f4ff;
+  color: #1f3d6d;
+  margin-right: auto;
+}
+
+.sb-chat-text {
+  white-space: pre-wrap;
+}
+
+@media (max-width: 767px) {
+  .sb-hero {
+    text-align: center;
+  }
+
+  .sb-hero-pill-group {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .sb-hero-pill-group .list-group-item {
+    margin-bottom: 0.5rem;
+  }
+}
